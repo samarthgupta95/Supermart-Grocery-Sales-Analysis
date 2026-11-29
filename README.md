@@ -24,7 +24,7 @@ An Excel-based data analysis project focused on evaluating overall sales perform
 
 The objective of this project is to develop an interactive Excel dashboard that helps the Supermart management team understand sales, profit, products, discounts, and geographic performance in one place. The dashboard is designed to help management answer important business questions without going through the complete dataset.
 
-The analysis is structured around four key business objectives, and a dashboard view for each one is included in the sections below.
+The analysis is structured around four key business objectives. Screenshots of the final dashboard are included in the Dashboard Preview section below.
 
 ## Business Objectives
 
@@ -34,25 +34,41 @@ The analysis is structured around four key business objectives, and a dashboard 
 - Examine how sales change over time.
 - Identify the regions generating the highest sales.
 
-![Overall Sales Performance](images/db1.png)
-
 ### 2. Understand Product Performance
 - Identify the categories and sub-categories generating the highest sales.
 - Identify products with high sales but comparatively low profit.
-
-![Product Performance](images/db2.png)
 
 ### 3. Understand Profit and Discount
 - Identify the categories and regions generating the highest profit.
 - Examine the relationship between discount and profit.
 
-![Profit and Discount](images/db3.png)
-
 ### 4. Understand Geographic Performance
 - Identify the states and cities generating the highest sales.
 - Identify locations with high sales but comparatively low profit.
 
-![Geographic Performance](images/db4.png)
+## Dashboard Preview
+
+The dashboard is built with PivotTables, PivotCharts, and slicers (Order Year, Region, Category, Sub Category, and City), so every chart can be filtered interactively in the Excel workbook. The screenshots below show the main views.
+
+### Overview: KPIs, Category Share, and Sales Trend
+Headline KPI cards (total sales, total profit, profit margin, most profitable city, and most profitable product), sales share by category, and the sales trend from 2015 to 2018.
+
+![Dashboard overview with KPIs, sales by category, and sales over time](images/db1.png)
+
+### Regional Sales and Discount vs Profit
+Sales by region alongside a scatter plot showing the relationship between discount and profit.
+
+![Sales by region and the relationship between discount and profit](images/db2.png)
+
+### Category & Sub-Category Performance
+Sales by product category and sub-category, and profit by category and region.
+
+![Sales and profit by product category, sub-category, and region](images/db3.png)
+
+### City-wise Sales
+Sales across all cities, used to identify top-performing locations.
+
+![City-wise sales](images/db4.png)
 
 ## Tools & Technologies
 
@@ -70,9 +86,9 @@ The analysis is structured around four key business objectives, and a dashboard 
 - **Category Performance:** Eggs, Meat & Fish led category sales at ₹2.27 million, followed closely by Snacks at ₹2.24 million. Snacks generated the highest category profit (approximately ₹568,179).
 - **Sales Trend:** Annual sales grew from ₹2.98 million in 2015 to ₹4.98 million in 2018, indicating consistent growth.
 - **Regional Performance:** The West region generated the highest sales (₹4.80 million, about 32.08% of total revenue) and the highest absolute profit (approximately ₹1.19 million).
-- **Product Performance:** Health Drinks was the top sub-category by both sales (₹1.05 million) and profit (approximately ₹267,470). High sales do not necessarily translate into the highest profit margin.
+- **Product Performance:** Health Drinks was the top sub-category by sales (₹1.05 million), while Noodles was the most profitable product on the dashboard. High sales do not necessarily translate into the highest profit.
 - **Discount vs Profit:** The correlation between discount and profit was approximately zero, indicating no meaningful linear relationship.
-- **Geographic Performance:** Kanyakumari recorded the highest city-level sales (approximately ₹706,764), while Vellore generated the highest city-level profit (approximately ₹174,073).
+- **Geographic Performance:** Kanyakumari recorded the highest city-level sales (approximately ₹706,764), while Karur was the most profitable city.
 
 ### Recommendations
 
@@ -90,7 +106,7 @@ The analysis is structured around four key business objectives, and a dashboard 
 |---|---|---|
 | `analysis & dashboard.xlsx` | [`analysis & dashboard/`](analysis%20%26%20dashboard/) | Excel workbook containing the analysis, interactive dashboard, and insights. |
 | `dataset.csv` | [`data/`](data/) | Dataset used for the analysis. |
-| `db1.png` to `db4.png` | [`images/`](images/) | Dashboard screenshots for each of the four business objectives. |
+| `db1.png` to `db4.png` | [`images/`](images/) | Dashboard screenshots used in the Dashboard Preview section. |
 
 ## Business Value
 
