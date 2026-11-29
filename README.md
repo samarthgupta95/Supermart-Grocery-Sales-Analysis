@@ -7,15 +7,24 @@ An Excel-based data analysis project focused on evaluating overall sales perform
     Supermart-Grocery-Sales-Analysis/
     │
     ├── README.md
-    ├── analysis & dashboard.xlsx
-    ├── dataset.csv
-    └── brief.pdf
+    │
+    ├── analysis & dashboard/
+    │   └── analysis & dashboard.xlsx
+    │
+    ├── data/
+    │   └── dataset.csv
+    │
+    └── images/
+        ├── db1.png
+        ├── db2.png
+        ├── db3.png
+        └── db4.png
 
 ## Project Overview
 
 The objective of this project is to develop an interactive Excel dashboard that helps the Supermart management team understand sales, profit, products, discounts, and geographic performance in one place. The dashboard is designed to help management answer important business questions without going through the complete dataset.
 
-The analysis is structured around four key business objectives.
+The analysis is structured around four key business objectives, and a dashboard view for each one is included in the sections below.
 
 ## Business Objectives
 
@@ -25,17 +34,25 @@ The analysis is structured around four key business objectives.
 - Examine how sales change over time.
 - Identify the regions generating the highest sales.
 
+![Overall Sales Performance](images/db1.png)
+
 ### 2. Understand Product Performance
 - Identify the categories and sub-categories generating the highest sales.
 - Identify products with high sales but comparatively low profit.
+
+![Product Performance](images/db2.png)
 
 ### 3. Understand Profit and Discount
 - Identify the categories and regions generating the highest profit.
 - Examine the relationship between discount and profit.
 
+![Profit and Discount](images/db3.png)
+
 ### 4. Understand Geographic Performance
 - Identify the states and cities generating the highest sales.
 - Identify locations with high sales but comparatively low profit.
+
+![Geographic Performance](images/db4.png)
 
 ## Tools & Technologies
 
@@ -69,11 +86,11 @@ The analysis is structured around four key business objectives.
 
 ## Project Files
 
-| File | Description |
-|---|---|
-| `analysis & dashboard.xlsx` | Excel workbook containing the analysis, interactive dashboard, and insights. |
-| `dataset.csv` | Dataset used for the analysis. |
-| `brief.pdf` | Document outlining the project requirements and business objectives. |
+| File | Location | Description |
+|---|---|---|
+| `analysis & dashboard.xlsx` | [`analysis & dashboard/`](analysis%20%26%20dashboard/) | Excel workbook containing the analysis, interactive dashboard, and insights. |
+| `dataset.csv` | [`data/`](data/) | Dataset used for the analysis. |
+| `db1.png` to `db4.png` | [`images/`](images/) | Dashboard screenshots for each of the four business objectives. |
 
 ## Business Value
 
